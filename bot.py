@@ -9,7 +9,7 @@ PASS = os.environ.get("BOT_PASS")
 
 # Mots-clés par ordre de priorité (le premier mot-clé qui trouve un article gagne).
 # Les noms sur le site sont en majuscules sans accent ("PATE JAMBON EMMENTAL").
-PLAT_PREFERE = "BURRITO CHORIZO, Poulet, Pâte"
+PLAT_PREFERE = "Pate, Poulet, Pâte"
 DESSERT_1_PREFERE = "Banane, Pomme, gaufre, gauffre"
 DESSERT_2_PREFERE = "Yaourt, compote, fruit"
 
